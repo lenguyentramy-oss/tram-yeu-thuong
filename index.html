@@ -1,29 +1,59 @@
-<span class="font-bold text-xs tracking-wider uppercase text-[#1C2B20]">TRẠM YÊU THƯƠNG</span>
-      </div>
+border-radius: 12px;
+      font-weight: 600;
+      font-size: 13.5px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
 
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-        <!-- Cột trái -->
-        <div class="lg:col-span-7 space-y-5">
-          <span class="inline-block px-4 py-1 rounded-full bg-[#E2EFA5] text-[#2B4C1E] text-xs font-bold uppercase tracking-wide">
-            VỀ CHÚNG TÔI
-          </span>
+    .wish-form button:hover {
+      background-color: #235A34;
+    }
 
-          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-normal leading-snug text-[#1C2B20]">
-            Hôm nay có chuyện gì<br class="hidden sm:inline" /> làm bạn lăn tăn không?
-          </h2>
+    /* SLIDE 5: ĐỘI NGŨ */
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 0.85fr;
+      gap: 24px;
+      align-items: start;
+    }
 
-          <div class="w-12 h-0.5 bg-[#235A34]"></div>
+    .team-title {
+      font-size: 36px;
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
 
-          <p class="text-sm sm:text-base text-[#1C2B20]/80 leading-relaxed max-w-xl">
-            Không phán xét, không áp lực – một góc nhỏ an toàn để bạn được lắng nghe.
-          </p>
+    .team-mid {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
 
-          <!-- 2 Thẻ thông số -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-            <div class="bg-[#E2EFA5] rounded-2xl p-5 sm:p-6">
-              <div class="text-2xl sm:text-3xl font-bold text-[#1D3E25]">24/7</div>
-              <p class="text-xs sm:text-sm font-medium text-[#1D3E25]/80 mt-1">Luôn sẵn sàng mở cửa</p>
-            </div>
-            <div class="bg-[#CFE6D4] rounded-2xl p-5 sm:p-6">
-              <div class="text-2xl sm:text-3xl font-bold text-[#1D3E25]">100%</div>
-              <p class="text-xs sm:text-sm font-medium text-[#1D3E25]/80 mt-1">B
+    .team-box {
+      border-radius: 20px;
+      padding: 22px 24px;
+    }
+
+    .team-box-tilt {
+      background-color: #1D3E25;
+      color: #FFFFFF;
+      transform: rotate(-1.5deg);
+    }
+
+    .team-100 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 6px;
+    }
+
+    .team-100 strong {
+      font-size: 34px;
+      color: #235A34;
+      line-height: 1;
+    }
+
+    .team-100 span {
+      font-size: 13px;
+      font-weight: 700;
