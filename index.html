@@ -1,28 +1,57 @@
-<div class="text-xs text-gray-700 font-medium mt-1">Bảo mật & Riêng tư tuyệt đối cho học sinh</div>
-                </div>
-            </div>
-
-            <div class="md:col-span-7 grid sm:grid-cols-2 gap-4">
-                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                    <div class="text-emerald-700 font-bold text-sm">💬 Góc Gỡ Rối</div>
-                    <p class="text-xs text-gray-500 leading-relaxed">Tâm sự ẩn danh, giải tỏa áp lực học tập và thi cử mỗi ngày.</p>
-                </div>
-                <div class="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm space-y-2">
-                    <div class="text-emerald-700 font-bold text-sm">✨ Tường Điều Ước</div>
-                    <p class="text-xs text-gray-500 leading-relaxed">Gửi gắm những lời chúc tích cực, lan tỏa năng lượng đến mọi người.</p>
-                </div>
-                <div class="card-green-dark p-6 rounded-2xl sm:col-span-2 space-y-1">
-                    <div class="text-xs text-emerald-300 font-bold uppercase tracking-wider">Cẩm Nang 24/7</div>
-                    <div class="font-bold text-base">Đồng hành cùng học sinh vượt qua mọi áp lực</div>
+<svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
                 </div>
             </div>
         </div>
-    </main>
 
-    <!-- Footer -->
-    <footer class="max-w-6xl mx-auto w-full text-center py-4 text-gray-400 text-xs">
-        Dự án khởi nghiệp xã hội • Trạm Yêu Thương © 2026
-    </footer>
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cream border-b border-forest/10 px-4 pt-2 pb-5 space-y-2 shadow-lg">
+            <a href="#trang-chu" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-ink hover:bg-mint/50">Trang chủ</a>
+            <a href="#ve-chung-toi" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-ink hover:bg-mint/50">Về chúng tôi</a>
+            <a href="#goc-chia-se" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-ink hover:bg-mint/50">Góc chia sẻ</a>
+            <a href="#buc-tuong-dieu-uoc" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-ink hover:bg-mint/50">Bức tường điều ước</a>
+            <a href="#doi-ngu" onclick="toggleMobileMenu()" class="block px-4 py-2.5 rounded-xl font-semibold text-ink hover:bg-mint/50">Đội ngũ</a>
+        </div>
+    </header>
 
-</body>
-</html>
+    <main>
+        <!-- ================= 2. HERO SECTION (SLIDE 1 + FORM ĐĂNG KÝ NHANH) ================= -->
+        <section id="trang-chu" class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden">
+            <!-- Họa tiết trang trí nền nhẹ nhàng -->
+            <div class="absolute top-10 left-10 w-64 h-64 bg-lime/40 rounded-full blur-3xl -z-10"></div>
+            <div class="absolute bottom-10 right-10 w-80 h-80 bg-mint/50 rounded-full blur-3xl -z-10"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    
+                    <!-- Cột Trái: Thông điệp chính & Thẻ cam kết (7 cột) -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- Badge -->
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-lime text-forest font-semibold text-xs sm:text-sm shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-forest animate-ping"></span>
+                            <span>Chăm Sóc Sức Khỏe Toàn Diện</span>
+                        </div>
+
+                        <!-- Tiêu đề lớn -->
+                        <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-ink leading-[1.18] tracking-tight">
+                            <span class="text-forest block mb-1">TRẠM YÊU THƯƠNG</span>
+                            Chúng mình ở đây để lắng nghe bạn
+                        </h1><!-- Phụ đề & Đường gạch nhấn xanh lá -->
+                        <div class="pt-1">
+                            <div class="w-16 h-1.5 bg-forest rounded-full mb-3"></div>
+                            <p class="text-sm sm:text-base font-bold tracking-wide text-forest uppercase">
+                                24/7 – LUÔN SẴN SÀNG LẮNG NGHE
+                            </p>
+                        </div>
+
+                        <!-- Thẻ Bảo mật 100% + Đồng hồ trực tuyến 24/7 -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <!-- Thẻ 100% Bảo mật (từ Slide 1) -->
+                            <div class="bg-mint rounded-2xl p-5 flex items-center gap-4 border border-forest/10 shadow-soft">
+                                <div class="w-14 h-14 rounded-2xl bg-white/80 flex items-center justify-center shrink-0 animate-gentle-pulse">
+                                    <!-- Icon ổ khóa trái tim -->
+                                    <svg class="w-8 h-8 text-ink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 10V7a4 4 0 118 0v3" />
+                                        <path fill="#1A2E1A" d
